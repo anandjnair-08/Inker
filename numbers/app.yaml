@@ -1,0 +1,6 @@
+name: Numbers
+description: ""
+ports: []
+bricks:
+- arduino:video_object_detection:
+    model: hand-gestures

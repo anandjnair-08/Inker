@@ -1,0 +1,6 @@
+# ignore app cache folder
+.cache/
+.venv/
+__pycache__/
+*.pyc
+.env
